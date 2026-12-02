@@ -1,4 +1,4 @@
-# Model Practical 1
+# Model Practical 3
 ## Model Practicals Of Engineering Design and Modelling.
 ## Date : 02-12-2026
 ## Reg No : 26015012
